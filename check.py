@@ -12,7 +12,7 @@ SITES = {
     # Home page only: replace with Kolkata's TCF Canada dates/booking page.
     "Kolkata": "https://bengale.afindia.org/",
     "Bhopal": "https://bhopal.afindia.org/product-category/exams-tcf/tcf-canada-onl-reg/",
-    "Bengaluru": "https://bangalore.afindia.org/tcf-cannada/",
+    "Bengaluru": "https://bangalore.afindia.org/tcf-canada/",
     "Trivandrum": "https://trivandrum.afindia.org/tcf-canada-exams/",
     "Ahmedabad": "https://ahmedabad.afindia.org/tcf/",
 }
