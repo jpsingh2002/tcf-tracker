@@ -104,7 +104,24 @@
   "fails": 0
  },
  "Bengaluru": {
-  "fails": 1
+  "url": "https://bangalore.afindia.org/tcf-canada/",
+  "lines": [
+   "Candidates may take the TCF Canada as many times as they wish; however, they must wait at least 20 days between each test attempt.",
+   "Exemptions cannot be granted under any circumstances for the TCF Canada.",
+   "REGISTRATIONS ARE NO LONGER ACCEPTED",
+   "Since the end of January 2022, the TCF Canada has also been recognised by the Ministry of Immigration, Francisation and Integration ( Ministère de l’Inclusion, Francisation et Immigration, MIFI ) to support an application to immigrate to the province of Québec.",
+   "TCF Canada",
+   "TCF Canada AEC TEAM 2026-11-19T11:43:06+05:30",
+   "TCF Canada Exam Preparation and Registration",
+   "TCF Canada session – 12 December 2026 – FULL",
+   "TCF Canada – Alliance française de Bangalore",
+   "The TCF Canada is a test accredited by Immigration, Refugees and Citizenship Canada ( IRCC ).",
+   "The TCF Canada is aimed at all individuals aged 16 years old and above, regardless of their nationality or mother tongue, who need to certify their level of French as part of the process of economic immigration to Canada or to obtain Canadian citizenship and, therefore, need to submit an application to Immigration, Refugees and Citizenship Canada (IRCC).",
+   "The TCF Canada is intended for anyone aged 16 or above, whether a French speaker or not, regardless of their nationality or native language (including French speakers and francophones), who wishes to undertake an application for economic permanent immigration or Canadian citizenship with Immigration, Refugees and Citizenship Canada (IRCC).",
+   "The TCF Canada is made up of 4 mandatory tests that assess general French language skills:",
+   "Who can register for TCF Canada?"
+  ],
+  "fails": 0
  },
  "Trivandrum": {
   "url": "https://trivandrum.afindia.org/tcf-canada-exams/",
