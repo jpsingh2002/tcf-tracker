@@ -182,5 +182,11 @@
    "ahmedabadadm 2026-11-04T12:03:06+05:30 09/12/2013 | Exams |"
   ],
   "fails": 0
+ },
+ "_daily": {
+  "last_sent": "",
+  "runs": 1,
+  "changes": [],
+  "fails": {}
  }
 }
