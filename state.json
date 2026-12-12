@@ -147,7 +147,7 @@
    "The Test de connaissance du français pour le Canada (TCF Canada) is an official French language proficiency test recognized by Immigration, Refugees and Citizenship Canada (IRCC) for immigration to Canada. The objective of the TCF Canada is to evaluate a candidate’s French language skills across six proficiency levels, aligned with the Common European Framework of Reference for Languages (CEFR). The TCF is designed for non-native speakers of French and is developed and administered by France Éducation International (FEI), under the French Ministry of Education.",
    "– Once registred, no refund request will be accepted"
   ],
-  "fails": 1
+  "fails": 0
  },
  "Ahmedabad": {
   "url": "https://ahmedabad.afindia.org/tcf/",
@@ -185,7 +185,7 @@
  },
  "_daily": {
   "last_sent": "2026-12-12-20",
-  "runs": 0,
+  "runs": 1,
   "changes": [],
   "fails": {}
  }
