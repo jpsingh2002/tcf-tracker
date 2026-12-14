@@ -9,6 +9,7 @@
    "Alliance Française de Delhi is pleased to announce the TCF...",
    "Candidates are advised to take note of this change from 1st September 2026. During this period, if a candidate has any concern regarding the conditions under which the examination was conducted, they may submit a complaint directly to the examination centre. Such complaints will be considered only if reported on the day of the examination . Complaints regarding examination conditions submitted after results have been received will not be admissible .",
    "Candidates may take the TCF Exam several times, allowing a minimum of 20 days between two exam sessions. ( – updated on 2nd June 2026)",
+   "Click here for TCF Canada Survey Form",
    "Closed",
    "Complaint Based on Test Conditions or Material Failure during TCF Canada Exam",
    "December 13, 2025",
@@ -25,6 +26,7 @@
    "Is the TCF exam in person or online?",
    "Once registered, no refund requests will be accepted , except in cases where the exam is cancelled by Alliance Française de Delhi. In such instances, candidates will be offered either an alternative exam date, or a full refund.",
    "Please note that the test will be conducted in two slots which will be allocated randomly and updated to candidates via mail:",
+   "Please note that this survey does not, under any circumstances, constitute a preliminary registration or a pre-registration process. For the time being, our registration procedures remain unchanged. Candidates must continue to register on the official registration dates announced in advance on our website.",
    "Quotation Marks « = Alt + 174",
    "Register",
    "Register for TCF Exam",
@@ -40,6 +42,7 @@
    "Starting in April 2023, TCF results will no no longer send a paper copy. You will be sent a digital version only.",
    "TCF ANF : To apply for French nationality.",
    "TCF Canada",
+   "TCF Canada 2027 update",
    "TCF Canada : To emigrate to Canada.",
    "TCF Canada Exam Day Guidelines",
    "TCF Canada Exam Schedule – 2026",
@@ -185,8 +188,10 @@
  },
  "_daily": {
   "last_sent": "2026-12-14-08",
-  "runs": 2,
-  "changes": [],
+  "runs": 3,
+  "changes": [
+   "Delhi"
+  ],
   "fails": {}
  }
 }
