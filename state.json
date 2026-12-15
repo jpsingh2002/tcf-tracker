@@ -96,14 +96,14 @@
    "Before any registration, please take the time to read all the information related to the test on the official website of the “France Education International”.",
    "Facebook",
    "Facebook Instagram WhatsApp LinkedIn Twitch YouTube Newsletter",
-   "If there are no seats left, kindly fill the TCF Exam Waitlist form : https://forms.gle/1Hxvgt4xMrboKMfS6",
+   "If there are no seats left, kindly fill the TCF Exam Waitlist form : Click here",
    "If you are interested in appearing in TCF CANADA (Pen & Paper) exam, select the date available below, fill the form & pay the fees. You also need to send us a scanned copy of your photo identity proof (Passport, Aadhaar). You won’t be able to attend to the exam without sending us all the document mentioned above.",
    "Orientation session",
+   "REGISTRATIONS FOR JANUARY, FEBRUARY, AND MARCH 2027 SESSIONS ARE NOW CLOSED.",
    "Register",
    "Register for TCF Canada Exam",
    "Registration Form",
    "Registration Form (February)",
-   "TCF CANADA – 06/04/2027",
    "TCF CANADA – 09/04/2027",
    "TCF CANADA – 13/04/2027",
    "TCF CANADA – 20/04/2027",
@@ -193,8 +193,9 @@
  },
  "_daily": {
   "last_sent": "2026-12-15-08",
-  "runs": 3,
+  "runs": 4,
   "changes": [
+   "Bhopal",
    "Bhopal"
   ],
   "fails": {}
