@@ -106,7 +106,6 @@
    "Registration Form (February)",
    "TCF CANADA – 13/04/2027",
    "TCF CANADA – 20/04/2027",
-   "TCF CANADA – 30/04/2027",
    "TCF Canada Exam Registration | Alliance Française de Bhopal",
    "TCF Online Reg."
   ],
@@ -191,13 +190,9 @@
   "fails": 0
  },
  "_daily": {
-  "last_sent": "2026-12-15-08",
-  "runs": 6,
-  "changes": [
-   "Bhopal",
-   "Bhopal",
-   "Bhopal"
-  ],
+  "last_sent": "2026-12-15-20",
+  "runs": 0,
+  "changes": [],
   "fails": {}
  }
 }
