@@ -104,7 +104,6 @@
    "Register for TCF Canada Exam",
    "Registration Form",
    "Registration Form (February)",
-   "TCF CANADA – 09/04/2027",
    "TCF CANADA – 13/04/2027",
    "TCF CANADA – 20/04/2027",
    "TCF CANADA – 30/04/2027",
@@ -193,8 +192,9 @@
  },
  "_daily": {
   "last_sent": "2026-12-15-08",
-  "runs": 5,
+  "runs": 6,
   "changes": [
+   "Bhopal",
    "Bhopal",
    "Bhopal"
   ],
