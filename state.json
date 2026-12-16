@@ -70,7 +70,7 @@
    "Who can access a candidate's TCF Exam result?",
    "Your TCF certification is valid for two years."
   ],
-  "fails": 0
+  "fails": 1
  },
  "Kolkata": {
   "url": "https://bengale.afindia.org/",
@@ -189,14 +189,14 @@
  },
  "_daily": {
   "last_sent": "2026-12-16-08",
-  "runs": 9,
+  "runs": 10,
   "changes": [
    "Bhopal",
    "Bhopal"
   ],
   "fails": {
    "Kolkata": 1,
-   "Delhi": 1
+   "Delhi": 2
   }
  }
 }
