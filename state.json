@@ -188,11 +188,9 @@
   "fails": 0
  },
  "_daily": {
-  "last_sent": "2026-12-17-08",
-  "runs": 12,
+  "last_sent": "2026-12-17-20",
+  "runs": 0,
   "changes": [],
-  "fails": {
-   "Delhi": 2
-  }
+  "fails": {}
  }
 }
