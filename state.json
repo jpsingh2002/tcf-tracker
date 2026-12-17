@@ -189,7 +189,7 @@
  },
  "_daily": {
   "last_sent": "2026-12-17-08",
-  "runs": 0,
+  "runs": 1,
   "changes": [],
   "fails": {}
  }
