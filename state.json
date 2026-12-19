@@ -186,13 +186,9 @@
   "fails": 0
  },
  "_daily": {
-  "last_sent": "2026-12-19-08",
-  "runs": 15,
-  "changes": [
-   "Bengaluru"
-  ],
-  "fails": {
-   "Delhi": 3
-  }
+  "last_sent": "2026-12-19-20",
+  "runs": 0,
+  "changes": [],
+  "fails": {}
  }
 }
