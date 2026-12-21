@@ -10,7 +10,6 @@
    "Candidates are advised to take note of this change from 1st September 2026. During this period, if a candidate has any concern regarding the conditions under which the examination was conducted, they may submit a complaint directly to the examination centre. Such complaints will be considered only if reported on the day of the examination . Complaints regarding examination conditions submitted after results have been received will not be admissible .",
    "Candidates may take the TCF Exam several times, allowing a minimum of 20 days between two exam sessions. ( – updated on 2nd June 2026)",
    "Click here for TCF Canada Survey Form",
-   "Closed",
    "Complaint Based on Test Conditions or Material Failure during TCF Canada Exam",
    "December 13, 2025",
    "December 7, 2026",
@@ -24,7 +23,9 @@
    "Important Update for TCF Canada Candidates – Sept 2026",
    "In general, the TCF grades and ranks candidates at one of the six levels (A1, A2, B1, B2, C1 or C2) on a scale defined by the Council of Europe (Common European Framework of Reference for Languages). TCF grade results are reliable measurements for determining proficiency. Each candidate is awarded a certificate which is valid for two years.",
    "Is the TCF exam in person or online?",
+   "Offline Registration begins 9:00 am onwards",
    "Once registered, no refund requests will be accepted , except in cases where the exam is cancelled by Alliance Française de Delhi. In such instances, candidates will be offered either an alternative exam date, or a full refund.",
+   "Online Registration begins 9:30 am onwards",
    "Please note that the test will be conducted in two slots which will be allocated randomly and updated to candidates via mail:",
    "Please note that this survey does not, under any circumstances, constitute a preliminary registration or a pre-registration process. For the time being, our registration procedures remain unchanged. Candidates must continue to register on the official registration dates announced in advance on our website.",
    "Quotation Marks « = Alt + 174",
@@ -32,9 +33,9 @@
    "Register for TCF Exam",
    "Registration",
    "Registration Date",
-   "Registration for the 16th Dec exam begins on 2nd December 2026. Offline registration at 9:00 AM only.",
+   "Registration for the TCF exams scheduled on 20 and 27 January 2027 will open on 6 January 2027. Offline registration will start at 9:00 AM, with a very limited number of seats available, followed by online registration at 9:30 AM on the same day.",
    "Registrations are accepted on a first-come, first-served basis , subject to seat availability.",
-   "Seats 15",
+   "Seats 22 + 22",
    "Seats are limited: TCF Canada seats are allotted on a first-come, first-served basis. Demand is high, and seats often fill within minutes of registration opening, both online and offline. Offline seats are extremely limited. To secure your seat, we strongly recommend registering online. Create your registration account in advance so you can book and pay quickly once slots open.",
    "September 5, 2026",
    "Slot 1",
@@ -56,7 +57,7 @@
    "TCF Canada – Test de connaissance du français pour le Canada",
    "TCF FAQ",
    "TCF Latest Updates",
-   "Test Date 16th December 2026",
+   "Test Date 20th January & 27th January 2027",
    "The TCF Canada consists of four compulsory modules , assessing both oral and written proficiency:",
    "The TCF exam is in person. Our site is located at Alliance Française de Delhi, 72, KK Birla Ln, Lodhi Gardens, Lodhi Estate, New Delhi.",
    "The TCF exam will be in a digital version and will be taken on a computer. The computer will have an English QWERTY keyboard. The TCF exam software features an integrated virtual on-screen keyboard that lets you click and insert accented letters ( é , à , ç , etc.) with your mouse.",
@@ -64,13 +65,13 @@
    "The Test de connaissance du français pour le Canada (TCF Canada) is an official French language proficiency test recognized by Immigration, Refugees and Citizenship Canada (IRCC) for immigration to Canada. The objective of the TCF Canada is to evaluate a candidate’s French language skills across six proficiency levels , aligned with the Common European Framework of Reference for Languages (CEFR) . The TCF is designed for non-native speakers of French and is developed and administered by France Éducation International (FEI) , under the French Ministry of Education.",
    "The computer will have an English QWERTY keyboard. You will be able to type in accents using the TCF exam software (Virtual Keyboard).",
    "The test may be taken multiple times, with a minimum interval of 20 days between two exam sessions.",
-   "Waiting list: If you secure a seat, you will receive a confirmation email. If all seats are full, your registration will be placed on a waiting list. In that case, please contact the Administration/Front Desk, who will help transfer your fee to the same exam date (subject to additional seats becoming available) or to the next available TCF exam date.",
+   "Waiting list: If you successfully secure a seat, you will receive a confirmation email. Once all available seats are filled, registration will automatically close. However, if your payment is successfully processed despite the seats being full, your registration will be placed on the waiting list. In such cases, please contact the Front Desk team for assistance. They will help you transfer your fee to the same exam date, subject to additional seats becoming available, or to the next available TCF exam date.",
    "What format is the TCF exam in? Do I need to know how to use French keyboard?",
    "What is TCF?",
    "Who can access a candidate's TCF Exam result?",
    "Your TCF certification is valid for two years."
   ],
-  "fails": 1
+  "fails": 0
  },
  "Kolkata": {
   "url": "https://bengale.afindia.org/",
@@ -187,8 +188,10 @@
  },
  "_daily": {
   "last_sent": "2026-12-21-08",
-  "runs": 0,
-  "changes": [],
+  "runs": 1,
+  "changes": [
+   "Delhi"
+  ],
   "fails": {}
  }
 }
