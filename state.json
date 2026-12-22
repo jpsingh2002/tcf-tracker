@@ -157,13 +157,12 @@
   "lines": [
    "A seat is confirmed only after successful payment.",
    "Additional information regarding the TCF test can be found on FEI’s website, here .",
-   "All exam slots for 2026 are currently full. No additional sessions will be scheduled for the remainder of the year.",
+   "All exam sessions until March 2027 are currently full. The centre is not accepting any pre-registrations at the moment. Interested candidates are requested to check our website in March 2027 for further updates regarding upcoming sessions.",
    "Candidates are advised to carefully review their results, as no result revaluation will be possible for tests taken from 1 September 2026 onwards .",
    "Click the google form link below to register yourself. Upon successful form submission, you will receive an email containing the payment link.",
    "Facebook",
    "Facebook Instagram",
    "From 1 September 2026 , in accordance with the new rules implemented by France Éducation international , requests for revaluation of TCF Canada results will no longer be accepted .",
-   "Interested candidates are welcome to fill out the form below and share their details with us. Our front desk team will get in touch as soon as new exam sessions are announced. Please note that each session has a limited availability of 18 seats. Seats are confirmed upon successful payment and allotted on a first-come, first-served basis.",
    "New upcoming sessions to be confirmed",
    "Once registered, no refund requests will be accepted",
    "Pre-Registration",
@@ -182,14 +181,16 @@
    "The TCF Canada sessions are organised throughout the year. Alliance Française d’Ahmedabad is an authorised centre to organise these sessions in line with the administering body France Éducation International (FEI).",
    "Upcoming Sessions",
    "Who should consider TCF Canada exam?",
-   "ahmedabadadm 2026-11-04T12:03:06+05:30 09/12/2013 | Exams |"
+   "ahmedabadadm 2026-12-22T15:27:55+05:30 09/12/2013 | Exams |"
   ],
   "fails": 0
  },
  "_daily": {
   "last_sent": "2026-12-22-08",
-  "runs": 6,
-  "changes": [],
+  "runs": 7,
+  "changes": [
+   "Ahmedabad"
+  ],
   "fails": {
    "Delhi": 1
   }
