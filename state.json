@@ -72,7 +72,7 @@
    "Who can access a candidate's TCF Exam result?",
    "Your TCF certification is valid for two years."
   ],
-  "fails": 16
+  "fails": 17
  },
  "Kolkata": {
   "url": "https://bengale.afindia.org/",
@@ -88,7 +88,7 @@
    "Register now",
    "TCF"
   ],
-  "fails": 0
+  "fails": 1
  },
  "Bhopal": {
   "url": "https://bhopal.afindia.org/product-category/exams-tcf/tcf-canada-onl-reg/",
@@ -109,7 +109,7 @@
    "TCF Canada Exam Registration | Alliance Française de Bhopal",
    "TCF Online Reg."
   ],
-  "fails": 0
+  "fails": 1
  },
  "Bengaluru": {
   "url": "https://bangalore.afindia.org/tcf-canada/",
@@ -188,10 +188,12 @@
  },
  "_daily": {
   "last_sent": "2026-12-30-20",
-  "runs": 8,
+  "runs": 9,
   "changes": [],
   "fails": {
-   "Delhi": 8
+   "Delhi": 9,
+   "Kolkata": 1,
+   "Bhopal": 1
   }
  }
 }
